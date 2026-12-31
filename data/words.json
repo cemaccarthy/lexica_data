@@ -1,1 +1,2042 @@
-[]
+[
+  {
+    "id": "liminal-01",
+    "word": "liminal",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈlɪm.ɪ.nəl/",
+    "definition": "Occupying a position at a threshold; of the disorienting in-between stage of a transition.",
+    "example": "Airports at three in the morning have a liminal hush, as if the building were between thoughts.",
+    "synonyms": [
+      "transitional",
+      "interstitial",
+      "crepuscular"
+    ],
+    "etymology": "From Latin limen ('threshold') + -al; adopted by anthropologists for the middle stage of a rite of passage.",
+    "tags": [
+      "threshold",
+      "atmosphere",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "quotidian-01",
+    "word": "quotidian",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/kwoʊˈtɪd.i.ən/",
+    "definition": "Daily; belonging to the ordinary, unremarkable routine of everyday life.",
+    "example": "She found the quotidian rituals of tea and toast steadier than any grand gesture.",
+    "synonyms": [
+      "everyday",
+      "workaday",
+      "mundane"
+    ],
+    "etymology": "Latin quotidianus, from quotidie ('each day'), from quot ('how many') + dies ('day').",
+    "tags": [
+      "time",
+      "routine",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "crepuscular-01",
+    "word": "crepuscular",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/krɪˈpʌs.kjə.lər/",
+    "definition": "Of or resembling twilight; dim and half-lit. In zoology, active at dawn and dusk.",
+    "example": "Deer are crepuscular, which is why the field behind the house stirs only at dusk.",
+    "synonyms": [
+      "twilit",
+      "dusky",
+      "vespertine"
+    ],
+    "etymology": "Latin crepusculum ('twilight'), from creper ('dusky, uncertain').",
+    "tags": [
+      "light",
+      "nature",
+      "time"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "halcyon-01",
+    "word": "halcyon",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈhæl.si.ən/",
+    "definition": "Denoting a past period remembered as idyllically happy and peaceful; serenely calm.",
+    "example": "He spoke of the halcyon summers before the scholarship, when the days ran long and unspent.",
+    "synonyms": [
+      "idyllic",
+      "serene",
+      "golden"
+    ],
+    "etymology": "Greek alkyōn, the kingfisher, a mythical bird said to calm the sea for fourteen winter days while it nested.",
+    "tags": [
+      "memory",
+      "peace",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "lambent-01",
+    "word": "lambent",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈlæm.bənt/",
+    "definition": "Of light or flame: playing lightly over a surface without burning it. Of wit: gently, softly brilliant.",
+    "example": "A lambent humour runs through the letters, never quite breaking into a laugh.",
+    "synonyms": [
+      "flickering",
+      "softly radiant",
+      "coruscating"
+    ],
+    "etymology": "Latin lambere ('to lick'), of a flame that licks rather than consumes.",
+    "tags": [
+      "light",
+      "wit"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "pellucid-01",
+    "word": "pellucid",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/pəˈluː.sɪd/",
+    "definition": "Translucently clear; of style or argument, easily understood and free of murk.",
+    "example": "His prose is pellucid: you can see straight to the bottom of the argument.",
+    "synonyms": [
+      "limpid",
+      "lucid",
+      "crystalline"
+    ],
+    "etymology": "Latin pellucidus, from per- ('through') + lucere ('to shine').",
+    "tags": [
+      "clarity",
+      "style",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "diaphanous-01",
+    "word": "diaphanous",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/daɪˈæf.ə.nəs/",
+    "definition": "So light and fine as to be almost transparent; filmy.",
+    "example": "A diaphanous mist hung over the river until the sun burned it away.",
+    "synonyms": [
+      "gossamer",
+      "sheer",
+      "filmy"
+    ],
+    "etymology": "Greek diaphanēs, from dia- ('through') + phainein ('to show').",
+    "tags": [
+      "texture",
+      "light"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "gossamer-01",
+    "word": "gossamer",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈɡɑː.sə.mər/",
+    "definition": "Extremely light, delicate and insubstantial, like drifting cobweb.",
+    "example": "The whole plot rests on a gossamer thread of coincidence.",
+    "synonyms": [
+      "diaphanous",
+      "delicate",
+      "filmy"
+    ],
+    "etymology": "Middle English gossomer, probably 'goose summer' — the mild November spell when geese were eaten and cobwebs drifted.",
+    "tags": [
+      "delicacy",
+      "texture"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "ineffable-01",
+    "word": "ineffable",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ɪnˈɛf.ə.bəl/",
+    "definition": "Too great or extreme to be expressed in words; unspeakable, usually in awe.",
+    "example": "There is an ineffable relief in the final bars that the analysis can only point at.",
+    "synonyms": [
+      "indescribable",
+      "unutterable",
+      "numinous"
+    ],
+    "etymology": "Latin ineffabilis, from in- ('not') + effari ('to speak out').",
+    "tags": [
+      "awe",
+      "language",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "evanescent-01",
+    "word": "evanescent",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˌɛv.əˈnɛs.ənt/",
+    "definition": "Quickly fading from sight, memory or existence; vanishing almost as it appears.",
+    "example": "Fame of that kind is evanescent; the work outlasts the applause.",
+    "synonyms": [
+      "fleeting",
+      "fugacious",
+      "transient"
+    ],
+    "etymology": "Latin evanescere ('to disappear'), from e- ('out') + vanus ('empty').",
+    "tags": [
+      "time",
+      "impermanence",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "ineluctable-01",
+    "word": "ineluctable",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˌɪn.ɪˈlʌk.tə.bəl/",
+    "definition": "Impossible to resist or escape; not to be struggled out of.",
+    "example": "The ineluctable return of the opening theme makes the ending feel earned rather than imposed.",
+    "synonyms": [
+      "inevitable",
+      "inexorable",
+      "unavoidable"
+    ],
+    "etymology": "Latin ineluctabilis, from in- ('not') + eluctari ('to struggle out of').",
+    "tags": [
+      "fate",
+      "necessity"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "sonorous-01",
+    "word": "sonorous",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈsɑː.nər.əs/",
+    "definition": "Imposingly deep, full and resonant in sound.",
+    "example": "The cello's sonorous low C fills the room like furniture.",
+    "synonyms": [
+      "resonant",
+      "mellifluous",
+      "plangent"
+    ],
+    "etymology": "Latin sonorus, from sonor ('sound').",
+    "tags": [
+      "sound",
+      "music",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "mellifluous-01",
+    "word": "mellifluous",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/məˈlɪf.lu.əs/",
+    "definition": "Sweet-flowing and musical; pleasant to hear.",
+    "example": "The clarinet line is so mellifluous that the accompaniment barely dares to move.",
+    "synonyms": [
+      "dulcet",
+      "sonorous",
+      "euphonious"
+    ],
+    "etymology": "Latin mellifluus, from mel ('honey') + fluere ('to flow').",
+    "tags": [
+      "sound",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "plangent-01",
+    "word": "plangent",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈplæn.dʒənt/",
+    "definition": "Loud, reverberating and mournful in sound; plaintive.",
+    "example": "A plangent oboe solo turns the scherzo's laughter into something closer to grief.",
+    "synonyms": [
+      "mournful",
+      "sonorous",
+      "lugubrious"
+    ],
+    "etymology": "Latin plangere ('to beat the breast, lament').",
+    "tags": [
+      "sound",
+      "grief",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "lugubrious-01",
+    "word": "lugubrious",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ləˈɡuː.bri.əs/",
+    "definition": "Looking or sounding dismal, often to an exaggerated or faintly comic degree.",
+    "example": "He read the weather forecast in a lugubrious baritone, as though announcing a state funeral.",
+    "synonyms": [
+      "doleful",
+      "mournful",
+      "saturnine"
+    ],
+    "etymology": "Latin lugubris, from lugere ('to mourn').",
+    "tags": [
+      "mood",
+      "humour",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "saturnine-01",
+    "word": "saturnine",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈsæt.ər.naɪn/",
+    "definition": "Gloomy, dark and brooding in temperament; slow and cold in manner.",
+    "example": "A saturnine young man sat at the back of the hall and applauded last.",
+    "synonyms": [
+      "morose",
+      "gloomy",
+      "taciturn"
+    ],
+    "etymology": "From Latin Saturnus; astrologers held that those born under Saturn were cold and melancholy.",
+    "tags": [
+      "temperament",
+      "mood"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "mercurial-01",
+    "word": "mercurial",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/mərˈkjʊər.i.əl/",
+    "definition": "Subject to sudden, unpredictable changes of mood or mind.",
+    "example": "Her mercurial temper made rehearsals thrilling and exhausting in equal measure.",
+    "synonyms": [
+      "capricious",
+      "volatile",
+      "fickle"
+    ],
+    "etymology": "From Mercury, the swift Roman messenger god, and the alchemists' quicksilver.",
+    "tags": [
+      "temperament",
+      "change",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "sanguine-01",
+    "word": "sanguine",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈsæŋ.ɡwɪn/",
+    "definition": "Cheerfully optimistic, especially in a difficult situation.",
+    "example": "He remained sanguine about the funding, which the rest of us found either admirable or insane.",
+    "synonyms": [
+      "optimistic",
+      "buoyant",
+      "hopeful"
+    ],
+    "etymology": "Latin sanguineus ('of blood'); in humoral medicine an excess of blood made one warm and cheerful.",
+    "tags": [
+      "temperament",
+      "optimism",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "phlegmatic-01",
+    "word": "phlegmatic",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/flɛɡˈmæt.ɪk/",
+    "definition": "Unemotional and stolidly calm; not easily excited.",
+    "example": "Phlegmatic to the last, he read the rejection letter and went to make lunch.",
+    "synonyms": [
+      "stoic",
+      "imperturbable",
+      "placid"
+    ],
+    "etymology": "Greek phlegma ('clammy moisture'), the humour believed to produce calm sluggishness.",
+    "tags": [
+      "temperament",
+      "calm"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "insouciant-01",
+    "word": "insouciant",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ɪnˈsuː.si.ənt/",
+    "definition": "Showing a casual, untroubled lack of concern.",
+    "example": "She answered the accusation with an insouciant shrug and lit another cigarette.",
+    "synonyms": [
+      "nonchalant",
+      "blithe",
+      "carefree"
+    ],
+    "etymology": "French, from in- ('not') + soucier ('to care'), from Latin sollicitare.",
+    "tags": [
+      "attitude",
+      "ease",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "languid-01",
+    "word": "languid",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈlæŋ.ɡwɪd/",
+    "definition": "Slow, relaxed and disinclined to exertion; pleasantly or wearily heavy.",
+    "example": "The August afternoons were languid, the fan turning over arguments nobody had the energy to finish.",
+    "synonyms": [
+      "listless",
+      "torpid",
+      "leisurely"
+    ],
+    "etymology": "Latin languidus, from languere ('to be faint or weak').",
+    "tags": [
+      "mood",
+      "summer",
+      "pace"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "ebullient-01",
+    "word": "ebullient",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ɪˈbʌl.i.ənt/",
+    "definition": "Overflowing with cheerfulness and energy; boiling over with enthusiasm.",
+    "example": "He came in ebullient, already three sentences into a story we had not been told the start of.",
+    "synonyms": [
+      "exuberant",
+      "effervescent",
+      "buoyant"
+    ],
+    "etymology": "Latin ebullire ('to boil out'), from e- + bullire ('to bubble').",
+    "tags": [
+      "energy",
+      "mood",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "winsome-01",
+    "word": "winsome",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈwɪn.səm/",
+    "definition": "Attractive in a fresh, open, slightly innocent way.",
+    "example": "There is something winsome about the little waltz, as though it were shy of its own prettiness.",
+    "synonyms": [
+      "charming",
+      "engaging",
+      "ingenuous"
+    ],
+    "etymology": "Old English wynsum ('pleasant'), from wyn ('joy').",
+    "tags": [
+      "charm",
+      "character"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "tenebrous-01",
+    "word": "tenebrous",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈtɛn.ə.brəs/",
+    "definition": "Dark, shadowy and obscure; shut away from light.",
+    "example": "The novel's tenebrous final chapter refuses to tell us who survived.",
+    "synonyms": [
+      "murky",
+      "gloomy",
+      "umbrageous"
+    ],
+    "etymology": "Latin tenebrosus, from tenebrae ('darkness').",
+    "tags": [
+      "shadow",
+      "atmosphere"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "refulgent-01",
+    "word": "refulgent",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/rɪˈfʌl.dʒənt/",
+    "definition": "Shining brightly; radiant, flashing back light.",
+    "example": "The brass enters, refulgent, and the whole texture turns to gold.",
+    "synonyms": [
+      "radiant",
+      "resplendent",
+      "coruscating"
+    ],
+    "etymology": "Latin refulgere ('to flash back'), from re- + fulgere ('to shine').",
+    "tags": [
+      "light",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "coruscating-01",
+    "word": "coruscating",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈkɔːr.ə.skeɪt.ɪŋ/",
+    "definition": "Flashing and sparkling; of wit or criticism, brilliantly scathing.",
+    "example": "Her review was coruscating: forty words of praise and four hundred of demolition.",
+    "synonyms": [
+      "scintillating",
+      "sparkling",
+      "dazzling"
+    ],
+    "etymology": "Latin coruscare ('to glitter, flash').",
+    "tags": [
+      "light",
+      "wit",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "verdant-01",
+    "word": "verdant",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈvɜːr.dənt/",
+    "definition": "Green with lush vegetation; figuratively, inexperienced.",
+    "example": "After the rain the valley was absurdly verdant, as if the colour had been turned up.",
+    "synonyms": [
+      "lush",
+      "leafy",
+      "green"
+    ],
+    "etymology": "Old French verdoyant, from Latin viridis ('green'), from virere ('to be green').",
+    "tags": [
+      "nature",
+      "colour"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "autumnal-01",
+    "word": "autumnal",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ɔːˈtʌm.nəl/",
+    "definition": "Of autumn; of the mellow, ripe, slightly waning later period of something.",
+    "example": "The late quartets have an autumnal warmth, ripeness without any hurry.",
+    "synonyms": [
+      "mellow",
+      "russet",
+      "wistful"
+    ],
+    "etymology": "Latin autumnalis, from autumnus ('autumn').",
+    "tags": [
+      "season",
+      "music",
+      "mood"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "protean-01",
+    "word": "protean",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈproʊ.ti.ən/",
+    "definition": "Constantly changing form; endlessly versatile.",
+    "example": "The theme is protean: it returns as a march, a lullaby and finally a fugue subject.",
+    "synonyms": [
+      "versatile",
+      "mutable",
+      "mercurial"
+    ],
+    "etymology": "From Proteus, the Greek sea god who changed shape to escape being questioned.",
+    "tags": [
+      "change",
+      "music",
+      "variation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "labyrinthine-01",
+    "word": "labyrinthine",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˌlæb.əˈrɪn.θaɪn/",
+    "definition": "Maze-like; intricate, winding and hard to follow.",
+    "example": "The plot is labyrinthine, but every corridor eventually opens onto the same courtyard.",
+    "synonyms": [
+      "intricate",
+      "convoluted",
+      "tortuous"
+    ],
+    "etymology": "Greek labyrinthos, the maze Daedalus built to house the Minotaur.",
+    "tags": [
+      "complexity",
+      "structure"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "sinuous-01",
+    "word": "sinuous",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈsɪn.ju.əs/",
+    "definition": "Full of curves and bends; moving with lithe, supple grace.",
+    "example": "A sinuous bass line winds underneath the melody without ever crossing it.",
+    "synonyms": [
+      "serpentine",
+      "winding",
+      "supple"
+    ],
+    "etymology": "Latin sinuosus, from sinus ('a bend, curve').",
+    "tags": [
+      "shape",
+      "movement",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "taciturn-01",
+    "word": "taciturn",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈtæs.ɪ.tɜːrn/",
+    "definition": "Habitually reserved and uncommunicative; saying little.",
+    "example": "He was taciturn for three movements and then said the only thing worth saying.",
+    "synonyms": [
+      "laconic",
+      "reticent",
+      "reserved"
+    ],
+    "etymology": "Latin taciturnus, from tacere ('to be silent').",
+    "tags": [
+      "speech",
+      "character",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "laconic-01",
+    "word": "laconic",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ləˈkɑː.nɪk/",
+    "definition": "Using very few words; terse to the point of brusqueness.",
+    "example": "His laconic reply — 'It'll do' — was, from him, an ovation.",
+    "synonyms": [
+      "terse",
+      "pithy",
+      "taciturn"
+    ],
+    "etymology": "Greek Lakōnikos ('of Laconia'), whose Spartan people were famous for blunt brevity.",
+    "tags": [
+      "speech",
+      "brevity",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "garrulous-01",
+    "word": "garrulous",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈɡær.ə.ləs/",
+    "definition": "Excessively talkative, especially about trivial things.",
+    "example": "The garrulous man beside me narrated the entire overture to his wife.",
+    "synonyms": [
+      "loquacious",
+      "voluble",
+      "chatty"
+    ],
+    "etymology": "Latin garrulus, from garrire ('to chatter').",
+    "tags": [
+      "speech",
+      "character",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "pithy-01",
+    "word": "pithy",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈpɪθ.i/",
+    "definition": "Concise and forcefully expressive; brief but full of substance.",
+    "example": "The footnote is pithy enough to be an epitaph.",
+    "synonyms": [
+      "terse",
+      "laconic",
+      "lapidary"
+    ],
+    "etymology": "From pith, the spongy core of a stem or spinal cord; figuratively, the essence of a thing.",
+    "tags": [
+      "brevity",
+      "style",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "lapidary-01",
+    "word": "lapidary",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈlæp.ɪ.dɛr.i/",
+    "definition": "Of language: as if engraved in stone — concise, elegant and monumental.",
+    "example": "The dedication is lapidary: nine words, and nothing to add.",
+    "synonyms": [
+      "pithy",
+      "chiselled",
+      "concise"
+    ],
+    "etymology": "Latin lapidarius ('of stone'), from lapis ('stone'); originally of inscriptions cut in stone.",
+    "tags": [
+      "style",
+      "brevity"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "perspicacious-01",
+    "word": "perspicacious",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˌpɜːr.spɪˈkeɪ.ʃəs/",
+    "definition": "Having ready insight into things; shrewd and penetrating in judgement.",
+    "example": "A perspicacious listener notices that the new theme is the old one upside down.",
+    "synonyms": [
+      "astute",
+      "shrewd",
+      "sagacious"
+    ],
+    "etymology": "Latin perspicax ('seeing through'), from perspicere ('to look closely at').",
+    "tags": [
+      "intelligence",
+      "perception"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "diffident-01",
+    "word": "diffident",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈdɪf.ɪ.dənt/",
+    "definition": "Modest or shy through lack of confidence in oneself.",
+    "example": "He was diffident about the piece, which he privately considered the best thing he had written.",
+    "synonyms": [
+      "shy",
+      "self-effacing",
+      "bashful"
+    ],
+    "etymology": "Latin diffidere ('to distrust'), from dis- + fidere ('to trust').",
+    "tags": [
+      "character",
+      "humility",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "punctilious-01",
+    "word": "punctilious",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/pʌŋkˈtɪl.i.əs/",
+    "definition": "Scrupulously attentive to detail, correctness or etiquette.",
+    "example": "She was punctilious about bowings, and the section sounded like one instrument for it.",
+    "synonyms": [
+      "meticulous",
+      "fastidious",
+      "scrupulous"
+    ],
+    "etymology": "Italian puntiglio ('a fine point'), from Latin punctum ('point').",
+    "tags": [
+      "precision",
+      "manners"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "fastidious-01",
+    "word": "fastidious",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/fæˈstɪd.i.əs/",
+    "definition": "Very attentive to accuracy and detail; hard to please.",
+    "example": "A fastidious editor removed every adjective, and the paragraph finally breathed.",
+    "synonyms": [
+      "exacting",
+      "punctilious",
+      "meticulous"
+    ],
+    "etymology": "Latin fastidiosus ('disdainful'), from fastidium ('loathing, squeamishness').",
+    "tags": [
+      "precision",
+      "taste",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "assiduous-01",
+    "word": "assiduous",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/əˈsɪd.ju.əs/",
+    "definition": "Showing sustained care and perseverance; constantly attentive.",
+    "example": "Assiduous practice made the difficult passage sound like an afterthought.",
+    "synonyms": [
+      "diligent",
+      "sedulous",
+      "industrious"
+    ],
+    "etymology": "Latin assiduus ('constantly present'), from assidere ('to sit beside').",
+    "tags": [
+      "work",
+      "discipline"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "indefatigable-01",
+    "word": "indefatigable",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˌɪn.dɪˈfæt.ɪ.ɡə.bəl/",
+    "definition": "Tireless; persisting without ever seeming to weary.",
+    "example": "An indefatigable correspondent, he wrote letters until the week he died.",
+    "synonyms": [
+      "tireless",
+      "unwearied",
+      "assiduous"
+    ],
+    "etymology": "Latin indefatigabilis, from in- ('not') + defatigare ('to wear out').",
+    "tags": [
+      "work",
+      "stamina"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "obdurate-01",
+    "word": "obdurate",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˈɑːb.dər.ət/",
+    "definition": "Stubbornly refusing to change one's mind; hardened against persuasion or feeling.",
+    "example": "The committee remained obdurate, and the hall was demolished in March.",
+    "synonyms": [
+      "unyielding",
+      "implacable",
+      "intransigent"
+    ],
+    "etymology": "Latin obdurare ('to harden'), from durus ('hard').",
+    "tags": [
+      "stubbornness",
+      "character"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "recalcitrant-01",
+    "word": "recalcitrant",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/rɪˈkæl.sɪ.trənt/",
+    "definition": "Obstinately uncooperative; kicking against authority or control.",
+    "example": "The recalcitrant radiator hisses all through the adagio.",
+    "synonyms": [
+      "unruly",
+      "refractory",
+      "intractable"
+    ],
+    "etymology": "Latin recalcitrare ('to kick back'), from calx ('heel').",
+    "tags": [
+      "resistance",
+      "humour",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "munificent-01",
+    "word": "munificent",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/mjuːˈnɪf.ɪ.sənt/",
+    "definition": "Far more generous or lavish than is usual or necessary.",
+    "example": "A munificent stranger paid for the piano and asked only that it be played.",
+    "synonyms": [
+      "bounteous",
+      "lavish",
+      "generous"
+    ],
+    "etymology": "Latin munificus, from munus ('gift') + facere ('to make').",
+    "tags": [
+      "generosity",
+      "money"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "parsimonious-01",
+    "word": "parsimonious",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/ˌpɑːr.sɪˈmoʊ.ni.əs/",
+    "definition": "Unwilling to spend or use resources; stingy. Of a theory or design, admirably economical.",
+    "example": "The orchestration is parsimonious — four instruments, no waste.",
+    "synonyms": [
+      "frugal",
+      "thrifty",
+      "penurious"
+    ],
+    "etymology": "Latin parsimonia, from parcere ('to spare').",
+    "tags": [
+      "money",
+      "economy",
+      "style"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "droll-01",
+    "word": "droll",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/droʊl/",
+    "definition": "Odd or quaint in a way that provokes dry, quiet amusement.",
+    "example": "He has a droll way of announcing disasters, as though reading a shipping forecast.",
+    "synonyms": [
+      "wry",
+      "whimsical",
+      "comic"
+    ],
+    "etymology": "French drôle, perhaps from Middle Dutch drolle ('little fellow, imp').",
+    "tags": [
+      "humour",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "capricious-01",
+    "word": "capricious",
+    "register": "literary",
+    "pos": "adjective",
+    "pronunciation": "/kəˈprɪʃ.əs/",
+    "definition": "Given to sudden, unaccountable changes of mood or behaviour.",
+    "example": "The weather here is capricious: four seasons before lunch.",
+    "synonyms": [
+      "mercurial",
+      "fickle",
+      "erratic"
+    ],
+    "etymology": "Italian capriccio ('a sudden start'), perhaps from capro ('goat'), from the skipping of goats.",
+    "tags": [
+      "change",
+      "temperament",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "peradventure-01",
+    "word": "peradventure",
+    "register": "archaic",
+    "pos": "adverb",
+    "pronunciation": "/ˌpɛr.ədˈvɛn.tʃər/",
+    "definition": "Perhaps; by chance; if it should happen that.",
+    "example": "Peradventure he will call tonight, though he has not called in a year.",
+    "synonyms": [
+      "perchance",
+      "perhaps",
+      "maybe"
+    ],
+    "etymology": "Middle English per aventure, from Old French par aventure ('by chance').",
+    "tags": [
+      "chance",
+      "archaic",
+      "hedging"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "susurrus-01",
+    "word": "susurrus",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/suːˈsʊr.əs/",
+    "definition": "A soft murmuring, whispering or rustling sound.",
+    "example": "A susurrus of page-turning rose from the audience between movements.",
+    "synonyms": [
+      "murmur",
+      "rustle",
+      "whisper"
+    ],
+    "etymology": "Latin susurrus ('a humming, whisper'), of imitative origin.",
+    "tags": [
+      "sound",
+      "quiet"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "petrichor-01",
+    "word": "petrichor",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈpɛt.rɪ.kɔːr/",
+    "definition": "The earthy scent released when rain falls on long-dry ground.",
+    "example": "The first storm in weeks brought petrichor up off the road like a memory.",
+    "synonyms": [
+      "earthiness",
+      "loam",
+      "rain-smell"
+    ],
+    "etymology": "Coined in 1964 by two Australian researchers, from Greek petra ('stone') + ichōr, the fluid said to run in the veins of the gods.",
+    "tags": [
+      "smell",
+      "rain",
+      "nature"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "gloaming-01",
+    "word": "gloaming",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈɡloʊ.mɪŋ/",
+    "definition": "Twilight; the soft falling light of dusk.",
+    "example": "We walked out in the gloaming and argued pleasantly about nothing.",
+    "synonyms": [
+      "twilight",
+      "dusk",
+      "crepuscule"
+    ],
+    "etymology": "Old English glōmung, from glōm ('twilight'); related to glow.",
+    "tags": [
+      "light",
+      "time",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "chiaroscuro-01",
+    "word": "chiaroscuro",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/kiˌɑːr.əˈskjʊər.oʊ/",
+    "definition": "The play of light against shade in art; any strong contrast of bright and dark.",
+    "example": "The novel works in chiaroscuro: comedy in one paragraph, ruin in the next.",
+    "synonyms": [
+      "contrast",
+      "shading",
+      "tenebrism"
+    ],
+    "etymology": "Italian chiaro ('clear, light') + oscuro ('dark').",
+    "tags": [
+      "art",
+      "light"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "palimpsest-01",
+    "word": "palimpsest",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈpæl.ɪmp.sɛst/",
+    "definition": "A manuscript scraped clean and written over, the older text still faintly showing; anything layered with its own past.",
+    "example": "The city is a palimpsest; every demolition shows an older street beneath.",
+    "synonyms": [
+      "layering",
+      "overwriting",
+      "vestige"
+    ],
+    "etymology": "Greek palimpsēstos ('scraped again'), from palin ('again') + psēstos ('rubbed smooth').",
+    "tags": [
+      "memory",
+      "history",
+      "layers"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "lacuna-01",
+    "word": "lacuna",
+    "register": "academic",
+    "pos": "noun",
+    "pronunciation": "/ləˈkjuː.nə/",
+    "definition": "A gap or missing portion, especially in a text, record or argument.",
+    "example": "The lacuna in the letters is exactly where the quarrel must have happened.",
+    "synonyms": [
+      "gap",
+      "hiatus",
+      "omission"
+    ],
+    "etymology": "Latin lacuna ('pool, hollow, hole'), from lacus ('lake').",
+    "tags": [
+      "absence",
+      "texts"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "apotheosis-01",
+    "word": "apotheosis",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/əˌpɑːθ.iˈoʊ.sɪs/",
+    "definition": "The highest point of development, the culminating glory; originally, elevation to divine status.",
+    "example": "The final variation is the apotheosis of a tune we first heard hummed at the piano.",
+    "synonyms": [
+      "culmination",
+      "climax",
+      "zenith"
+    ],
+    "etymology": "Greek apotheoun ('to deify'), from apo- + theos ('god').",
+    "tags": [
+      "peak",
+      "music",
+      "transformation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "frisson-01",
+    "word": "frisson",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈfriː.sɒn/",
+    "definition": "A sudden shiver of excitement, fear or pleasure; a thrill that runs through the body.",
+    "example": "A frisson went through the hall when the soloist walked out barefoot.",
+    "synonyms": [
+      "shiver",
+      "thrill",
+      "tingle"
+    ],
+    "etymology": "Borrowed from French frisson ('a shiver'), from frissonner ('to shudder').",
+    "tags": [
+      "emotion",
+      "body",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "ennui-01",
+    "word": "ennui",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ɑːnˈwiː/",
+    "definition": "Listless weariness and dissatisfaction arising from lack of occupation or interest.",
+    "example": "A grand ennui settled over the holiday house by the fourth rainy day.",
+    "synonyms": [
+      "boredom",
+      "tedium",
+      "lassitude"
+    ],
+    "etymology": "French ennui, from Latin in odio, as in mihi in odio est ('it is hateful to me').",
+    "tags": [
+      "mood",
+      "boredom",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "alacrity-01",
+    "word": "alacrity",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/əˈlæk.rɪ.ti/",
+    "definition": "Brisk and cheerful readiness; eager willingness.",
+    "example": "She accepted the invitation with an alacrity that surprised even her.",
+    "synonyms": [
+      "eagerness",
+      "readiness",
+      "zeal"
+    ],
+    "etymology": "Latin alacritas, from alacer ('brisk, lively').",
+    "tags": [
+      "energy",
+      "willingness",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "aplomb-01",
+    "word": "aplomb",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/əˈplɑːm/",
+    "definition": "Self-confidence and composure, especially in a demanding situation.",
+    "example": "He handled the broken string with such aplomb that half the audience thought it was part of the piece.",
+    "synonyms": [
+      "poise",
+      "sangfroid",
+      "composure"
+    ],
+    "etymology": "French aplomb ('perpendicularity'), from à plomb ('according to the plumb line').",
+    "tags": [
+      "composure",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "sangfroid-01",
+    "word": "sangfroid",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˌsɑːŋˈfrwɑː/",
+    "definition": "Coolness and composure under strain or danger.",
+    "example": "Her sangfroid during the fire alarm was almost unsettling.",
+    "synonyms": [
+      "aplomb",
+      "equanimity",
+      "composure"
+    ],
+    "etymology": "French sang-froid, literally 'cold blood'.",
+    "tags": [
+      "composure",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "verve-01",
+    "word": "verve",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/vɜːrv/",
+    "definition": "Vigour, spirit and dash, especially in artistic performance.",
+    "example": "The young quartet plays with a verve that more careful ensembles have forgotten.",
+    "synonyms": [
+      "vigour",
+      "dash",
+      "brio"
+    ],
+    "etymology": "French verve ('liveliness, fancy'), going back to Latin verba ('words').",
+    "tags": [
+      "energy",
+      "style",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "gravitas-01",
+    "word": "gravitas",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈɡræv.ɪ.tɑːs/",
+    "definition": "Weight and seriousness of manner; dignity that makes people listen.",
+    "example": "At twenty-two she already had the gravitas of someone who has read the whole score.",
+    "synonyms": [
+      "dignity",
+      "seriousness",
+      "weight"
+    ],
+    "etymology": "Latin gravitas ('weight, seriousness'), from gravis ('heavy').",
+    "tags": [
+      "character",
+      "presence",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "pathos-01",
+    "word": "pathos",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈpeɪ.θɑːs/",
+    "definition": "The quality in a work or situation that arouses pity and sadness.",
+    "example": "The pathos of the last page is that nothing is resolved; the theme simply stops.",
+    "synonyms": [
+      "poignancy",
+      "sorrow",
+      "pity"
+    ],
+    "etymology": "Greek pathos ('suffering, feeling'), from pathein ('to suffer').",
+    "tags": [
+      "emotion",
+      "art",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "bathos-01",
+    "word": "bathos",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈbeɪ.θɑːs/",
+    "definition": "An abrupt slip from the elevated to the commonplace; an anticlimax, often unintentionally comic.",
+    "example": "The eulogy collapsed into bathos when he praised the deceased's parking skills.",
+    "synonyms": [
+      "anticlimax",
+      "letdown",
+      "sentimentality"
+    ],
+    "etymology": "Greek bathos ('depth'); pressed into service by Pope in 1727 as the opposite of sublimity.",
+    "tags": [
+      "rhetoric",
+      "humour"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "hubris-01",
+    "word": "hubris",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈhjuː.brɪs/",
+    "definition": "Excessive pride or self-confidence, especially of the kind that invites a fall.",
+    "example": "It was hubris to schedule the marathon fugue immediately after lunch.",
+    "synonyms": [
+      "arrogance",
+      "presumption",
+      "conceit"
+    ],
+    "etymology": "Greek hybris ('insolence, outrage'), originally a legal term for assault on another's honour.",
+    "tags": [
+      "character",
+      "tragedy",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "catharsis-01",
+    "word": "catharsis",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/kəˈθɑːr.sɪs/",
+    "definition": "The release of pent-up emotion through art or experience, leaving relief behind.",
+    "example": "The final chord is pure catharsis; the room exhales.",
+    "synonyms": [
+      "release",
+      "purgation",
+      "relief"
+    ],
+    "etymology": "Greek katharsis ('cleansing'), from kathairein ('to cleanse'); Aristotle's word for what tragedy does to us.",
+    "tags": [
+      "emotion",
+      "art",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "epiphany-01",
+    "word": "epiphany",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ɪˈpɪf.ə.ni/",
+    "definition": "A sudden, striking realisation in which the essence of something becomes clear.",
+    "example": "The epiphany arrived not at the desk but on the bus, as they always do.",
+    "synonyms": [
+      "revelation",
+      "insight",
+      "realisation"
+    ],
+    "etymology": "Greek epiphaneia ('manifestation'), from epiphainein ('to display').",
+    "tags": [
+      "insight",
+      "moments",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "vicissitude-01",
+    "word": "vicissitude",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/vɪˈsɪs.ɪ.tuːd/",
+    "definition": "A change of circumstances or fortune, typically unwelcome; the ups and downs of a life.",
+    "example": "They stayed friends through every vicissitude of the band's brief and disastrous career.",
+    "synonyms": [
+      "fluctuation",
+      "upheaval",
+      "change"
+    ],
+    "etymology": "Latin vicissitudo, from vicis ('change, alternation').",
+    "tags": [
+      "change",
+      "fortune"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "legerdemain-01",
+    "word": "legerdemain",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˌlɛdʒ.ər.dəˈmeɪn/",
+    "definition": "Sleight of hand; trickery or deft manipulation too skilful to follow.",
+    "example": "The modulation is pure legerdemain: you are in a new key before you notice the door.",
+    "synonyms": [
+      "prestidigitation",
+      "trickery",
+      "sleight"
+    ],
+    "etymology": "Middle French léger de main, literally 'light of hand'.",
+    "tags": [
+      "skill",
+      "deception",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "sophistry-01",
+    "word": "sophistry",
+    "register": "academic",
+    "pos": "noun",
+    "pronunciation": "/ˈsɑː.fɪs.tri/",
+    "definition": "Clever but fallacious argument, especially used to deceive or to dress up self-interest.",
+    "example": "The whole editorial is sophistry with footnotes.",
+    "synonyms": [
+      "casuistry",
+      "fallacy",
+      "speciousness"
+    ],
+    "etymology": "Greek sophistēs ('one who makes a business of wisdom'), from sophos ('wise').",
+    "tags": [
+      "reasoning",
+      "rhetoric",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "peroration-01",
+    "word": "peroration",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˌpɛr.əˈreɪ.ʃən/",
+    "definition": "The concluding part of a speech, usually impassioned and summarising; a grand finale.",
+    "example": "His peroration lasted longer than the argument it concluded.",
+    "synonyms": [
+      "conclusion",
+      "summation",
+      "coda"
+    ],
+    "etymology": "Latin peroratio, from perorare ('to speak at length, to finish a speech').",
+    "tags": [
+      "rhetoric",
+      "endings"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "jeremiad-01",
+    "word": "jeremiad",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˌdʒɛr.əˈmaɪ.əd/",
+    "definition": "A long, mournful complaint about the state of things.",
+    "example": "The review is a jeremiad about the death of the concert hall, written by a man who never attends.",
+    "synonyms": [
+      "lament",
+      "diatribe",
+      "complaint"
+    ],
+    "etymology": "From the prophet Jeremiah, traditional author of the Book of Lamentations.",
+    "tags": [
+      "rhetoric",
+      "complaint",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "paean-01",
+    "word": "paean",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈpiː.ən/",
+    "definition": "A song or work of exuberant praise and triumph.",
+    "example": "The finale is a paean to the ordinary day, scored for full orchestra.",
+    "synonyms": [
+      "hymn",
+      "tribute",
+      "encomium"
+    ],
+    "etymology": "Greek paian, a hymn to Apollo and a chant of healing, from Paian, a name of the god.",
+    "tags": [
+      "praise",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "elegy-01",
+    "word": "elegy",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈɛl.ə.dʒi/",
+    "definition": "A mournful poem or piece of music, especially a lament for the dead.",
+    "example": "The slow movement is an elegy that never names its subject.",
+    "synonyms": [
+      "lament",
+      "threnody",
+      "dirge"
+    ],
+    "etymology": "Greek elegeia, from elegos ('mournful poem'), originally written in elegiac couplets.",
+    "tags": [
+      "grief",
+      "music",
+      "poetry"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "threnody-01",
+    "word": "threnody",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈθrɛn.ə.di/",
+    "definition": "A song, poem or utterance of mourning; a dirge.",
+    "example": "He called it a threnody, which explained why nobody wanted to programme it twice.",
+    "synonyms": [
+      "elegy",
+      "dirge",
+      "lament"
+    ],
+    "etymology": "Greek thrēnōidia, from thrēnos ('wailing') + ōidē ('song').",
+    "tags": [
+      "grief",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "coda-01",
+    "word": "coda",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈkoʊ.də/",
+    "definition": "The concluding passage of a piece or work; any final event that sums up what came before.",
+    "example": "The coda is twelve bars long and settles the argument without reopening it.",
+    "synonyms": [
+      "finale",
+      "epilogue",
+      "peroration"
+    ],
+    "etymology": "Italian coda ('tail'), from Latin cauda.",
+    "tags": [
+      "music",
+      "endings",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "arabesque-01",
+    "word": "arabesque",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˌær.əˈbɛsk/",
+    "definition": "An ornament of intertwining flowing lines; in music, a florid decorative passage.",
+    "example": "The right hand spins an arabesque above a bass that refuses to move.",
+    "synonyms": [
+      "flourish",
+      "filigree",
+      "ornament"
+    ],
+    "etymology": "French arabesque ('in the Arabic style'), from Italian arabesco.",
+    "tags": [
+      "art",
+      "music",
+      "ornament"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "patina-01",
+    "word": "patina",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/pəˈtiː.nə/",
+    "definition": "The sheen a surface acquires through age and use; an aura gathered over time.",
+    "example": "Fifty years of hands had left a patina on the keys that no polish could imitate.",
+    "synonyms": [
+      "sheen",
+      "gloss",
+      "veneer"
+    ],
+    "etymology": "Italian patina ('varnish'), from Latin patina ('shallow dish').",
+    "tags": [
+      "age",
+      "objects",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "vestige-01",
+    "word": "vestige",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈvɛs.tɪdʒ/",
+    "definition": "A surviving trace of something that is disappearing or gone.",
+    "example": "The last vestige of the old harbour is a bollard in a car park.",
+    "synonyms": [
+      "trace",
+      "remnant",
+      "relic"
+    ],
+    "etymology": "French vestige, from Latin vestigium ('footprint, trace').",
+    "tags": [
+      "memory",
+      "remnants",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "simulacrum-01",
+    "word": "simulacrum",
+    "register": "academic",
+    "pos": "noun",
+    "pronunciation": "/ˌsɪm.jəˈleɪ.krəm/",
+    "definition": "An image or representation of something; an imitation that substitutes for the real thing.",
+    "example": "The reunion was a simulacrum of the old band, all the gestures and none of the hunger.",
+    "synonyms": [
+      "likeness",
+      "semblance",
+      "imitation"
+    ],
+    "etymology": "Latin simulacrum ('likeness'), from simulare ('to make like, imitate').",
+    "tags": [
+      "copies",
+      "reality"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "reverie-01",
+    "word": "reverie",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈrɛv.ər.i/",
+    "definition": "A state of being pleasantly lost in one's own thoughts; a daydream.",
+    "example": "The nocturne seems less composed than overheard in a reverie.",
+    "synonyms": [
+      "daydream",
+      "musing",
+      "trance"
+    ],
+    "etymology": "French rêverie, from rêver ('to dream').",
+    "tags": [
+      "mind",
+      "music",
+      "dream"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "peregrination-01",
+    "word": "peregrination",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˌpɛr.ɪ.ɡrɪˈneɪ.ʃən/",
+    "definition": "A long, wandering journey, especially on foot and without much hurry.",
+    "example": "His peregrinations through the second-hand bookshops of three countries filled eleven notebooks.",
+    "synonyms": [
+      "wandering",
+      "travels",
+      "ramble"
+    ],
+    "etymology": "Latin peregrinatio, from peregrinus ('foreigner'), from per- ('through') + ager ('field, land').",
+    "tags": [
+      "travel",
+      "walking"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "sojourn-01",
+    "word": "sojourn",
+    "register": "literary",
+    "pos": "noun",
+    "pronunciation": "/ˈsoʊ.dʒɜːrn/",
+    "definition": "A temporary stay somewhere; a residence that is understood to end.",
+    "example": "A brief sojourn in Ottawa convinced him that winter is a state of mind.",
+    "synonyms": [
+      "stay",
+      "visit",
+      "residence"
+    ],
+    "etymology": "Old French sojorn, from Latin subdiurnare ('to spend the day'), from sub- + diurnus ('of a day').",
+    "tags": [
+      "travel",
+      "time",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "ameliorate-01",
+    "word": "ameliorate",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/əˈmiː.li.ə.reɪt/",
+    "definition": "To make a bad or unsatisfactory situation better.",
+    "example": "Nothing ameliorates a bad rehearsal faster than a good lunch.",
+    "synonyms": [
+      "improve",
+      "mitigate",
+      "alleviate"
+    ],
+    "etymology": "From French améliorer, from Latin melior ('better').",
+    "tags": [
+      "change",
+      "improvement",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "obfuscate-01",
+    "word": "obfuscate",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ˈɑːb.fə.skeɪt/",
+    "definition": "To make something obscure or unintelligible, deliberately or otherwise.",
+    "example": "The memo manages to obfuscate a decision that could be stated in nine words.",
+    "synonyms": [
+      "obscure",
+      "muddle",
+      "cloud"
+    ],
+    "etymology": "Late Latin obfuscare ('to darken'), from ob- ('over') + fuscus ('dark').",
+    "tags": [
+      "clarity",
+      "rhetoric",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "elucidate-01",
+    "word": "elucidate",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ɪˈluː.sɪ.deɪt/",
+    "definition": "To make clear; to throw light on a difficulty.",
+    "example": "One good example elucidates what three paragraphs of theory could not.",
+    "synonyms": [
+      "clarify",
+      "illuminate",
+      "explicate"
+    ],
+    "etymology": "Late Latin elucidare, from e- ('out') + lucidus ('bright'), from lux ('light').",
+    "tags": [
+      "clarity",
+      "teaching"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "expatiate-01",
+    "word": "expatiate",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ɪkˈspeɪ.ʃi.eɪt/",
+    "definition": "To speak or write at length and in detail on a subject.",
+    "example": "Given ten minutes he will expatiate on the fingering of a single bar.",
+    "synonyms": [
+      "elaborate",
+      "discourse",
+      "descant"
+    ],
+    "etymology": "Latin expatiari ('to wander about'), from ex- ('out') + spatiari ('to walk'), from spatium ('space').",
+    "tags": [
+      "speech",
+      "length"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "ruminate-01",
+    "word": "ruminate",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ˈruː.mɪ.neɪt/",
+    "definition": "To turn something over in the mind at length; literally, of cattle, to chew the cud.",
+    "example": "He ruminated on the letter for a week before answering it in two lines.",
+    "synonyms": [
+      "ponder",
+      "brood",
+      "muse"
+    ],
+    "etymology": "Latin ruminari ('to chew the cud, turn over in the mind'), from rumen ('gullet').",
+    "tags": [
+      "thought",
+      "slowness",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "prevaricate-01",
+    "word": "prevaricate",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/prɪˈvær.ɪ.keɪt/",
+    "definition": "To speak evasively in order to avoid telling the truth.",
+    "example": "Asked directly whether he had practised, he prevaricated for a full minute.",
+    "synonyms": [
+      "equivocate",
+      "dodge",
+      "temporize"
+    ],
+    "etymology": "Latin praevaricari ('to walk crookedly, deviate'), from prae- + varicare ('to straddle'), from varus ('bent').",
+    "tags": [
+      "speech",
+      "evasion",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "equivocate-01",
+    "word": "equivocate",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ɪˈkwɪv.ə.keɪt/",
+    "definition": "To use ambiguous language so as to conceal the truth or avoid commitment.",
+    "example": "She equivocated so gracefully that we agreed without noticing what we had agreed to.",
+    "synonyms": [
+      "prevaricate",
+      "hedge",
+      "temporize"
+    ],
+    "etymology": "Late Latin aequivocare, from aeque ('equally') + vocare ('to call') — one name given to two things.",
+    "tags": [
+      "speech",
+      "evasion",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "inveigh-01",
+    "word": "inveigh",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ɪnˈveɪ/",
+    "definition": "To speak or write against something with great hostility; to rail. Used with against.",
+    "example": "He inveighed against streaming for an hour and then asked for the playlist.",
+    "synonyms": [
+      "rail",
+      "fulminate",
+      "denounce"
+    ],
+    "etymology": "Latin invehere ('to carry in, attack with words'), from in- + vehere ('to carry').",
+    "tags": [
+      "speech",
+      "anger"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "fulminate-01",
+    "word": "fulminate",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ˈfʊl.mɪ.neɪt/",
+    "definition": "To protest or denounce loudly and forcefully, as if hurling thunderbolts.",
+    "example": "The letters page fulminates weekly about the parking near the concert hall.",
+    "synonyms": [
+      "inveigh",
+      "rail",
+      "thunder"
+    ],
+    "etymology": "Latin fulminare ('to strike with lightning'), from fulmen ('thunderbolt').",
+    "tags": [
+      "anger",
+      "speech",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "adumbrate-01",
+    "word": "adumbrate",
+    "register": "academic",
+    "pos": "verb",
+    "pronunciation": "/ˈæd.əm.breɪt/",
+    "definition": "To sketch out roughly; to foreshadow; to overshadow or partly obscure.",
+    "example": "The first movement adumbrates the theme that the finale will finally state outright.",
+    "synonyms": [
+      "foreshadow",
+      "outline",
+      "sketch"
+    ],
+    "etymology": "Latin adumbrare ('to shade, sketch in outline'), from ad- + umbra ('shadow').",
+    "tags": [
+      "structure",
+      "foreshadowing"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "limn-01",
+    "word": "limn",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/lɪm/",
+    "definition": "To depict in painting or in words; to describe or outline vividly. The n is silent.",
+    "example": "In two sentences she limns the whole household, including the dog.",
+    "synonyms": [
+      "depict",
+      "portray",
+      "delineate"
+    ],
+    "etymology": "Middle English limnen, from Old French enluminer ('to illuminate a manuscript'), from Latin illuminare.",
+    "tags": [
+      "description",
+      "art"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "burgeon-01",
+    "word": "burgeon",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ˈbɜːr.dʒən/",
+    "definition": "To begin to grow rapidly; to bud and flourish.",
+    "example": "The variations burgeon from a tune you could hum in four seconds.",
+    "synonyms": [
+      "flourish",
+      "proliferate",
+      "effloresce"
+    ],
+    "etymology": "Old French burjon ('a bud'); originally 'to put forth buds'.",
+    "tags": [
+      "growth",
+      "music"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "assuage-01",
+    "word": "assuage",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/əˈsweɪdʒ/",
+    "definition": "To make an unpleasant feeling less intense; to satisfy a hunger or desire.",
+    "example": "Only the slow movement assuages the restlessness the opening sets up.",
+    "synonyms": [
+      "soothe",
+      "allay",
+      "mollify"
+    ],
+    "etymology": "Old French assouagier, from Latin ad- + suavis ('sweet, agreeable').",
+    "tags": [
+      "comfort",
+      "emotion",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "mollify-01",
+    "word": "mollify",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ˈmɑː.lɪ.faɪ/",
+    "definition": "To soften someone's anger or anxiety; to appease.",
+    "example": "Nothing mollifies a conductor whose rehearsal has been cut by twenty minutes.",
+    "synonyms": [
+      "placate",
+      "appease",
+      "assuage"
+    ],
+    "etymology": "Latin mollificare, from mollis ('soft') + facere ('to make').",
+    "tags": [
+      "comfort",
+      "conflict",
+      "conversation"
+    ],
+    "createdAt": 1798748049206
+  },
+  {
+    "id": "temporize-01",
+    "word": "temporize",
+    "register": "literary",
+    "pos": "verb",
+    "pronunciation": "/ˈtɛm.pə.raɪz/",
+    "definition": "To delay deciding or committing in order to gain time.",
+    "example": "He temporized, asked to see the score, and by then the question had died.",
+    "synonyms": [
+      "stall",
+      "equivocate",
+      "procrastinate"
+    ],
+    "etymology": "French temporiser ('to bide one's time'), from Latin tempus ('time').",
+    "tags": [
+      "delay",
+      "tactics"
+    ],
+    "createdAt": 1798748049206
+  }
+]
