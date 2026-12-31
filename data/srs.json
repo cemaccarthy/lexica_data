@@ -10,5 +10,29 @@
     "ease": 1.96,
     "reps": 0,
     "due": "2026-12-31"
+  },
+  "crepuscular-01": {
+    "interval": 0,
+    "ease": 1.96,
+    "reps": 0,
+    "due": "2026-12-31"
+  },
+  "halcyon-01": {
+    "interval": 0,
+    "ease": 1.96,
+    "reps": 0,
+    "due": "2026-12-31"
+  },
+  "lambent-01": {
+    "interval": 0,
+    "ease": 1.96,
+    "reps": 0,
+    "due": "2026-12-31"
+  },
+  "pellucid-01": {
+    "interval": 0,
+    "ease": 1.96,
+    "reps": 0,
+    "due": "2026-12-31"
   }
 }
